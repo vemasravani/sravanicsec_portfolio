@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio of a passionate web developer.">
+    <title>My Portfolio | Web Developer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Loading Screen -->
+    <div class="loader" id="loader">
+        <div class="loader-circle"></div>
+        <p>Loading Portfolio...</p>
+    </div>
+
+    <!-- Scroll Progress -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Background Decorations -->
+    <div class="background-shape shape-one"></div>
+    <div class="background-shape shape-two"></div>
+
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">
+                Port<span>folio.</span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#certifications" class="nav-link">Certificates</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    ☀
+                </button>
+
+                <a href="#contact" class="nav-button">Let's Talk ↗</a>
+
+                <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HOME SECTION -->
+        <section class="hero section" id="home">
+            <div class="container hero-grid">
+
+                <div class="hero-content reveal">
+
+                    <span class="availability">
+                        <span class="status-dot"></span>
+                        Available for opportunities
+                    </span>
+
+                    <p class="hero-greeting">HELLO, I'M</p>
+
+                    <h1>
+                        Your Name
+                        <span class="gradient-text">Creative Developer.</span>
+                    </h1>
+
+                    <h2 class="typing-container">
+                        I'm a <span id="typingText"></span><span class="cursor">|</span>
+                    </h2>
+
+                    <p class="hero-description">
+                        I create modern, responsive and user-friendly websites
+                        with creative designs and powerful functionality.
+                        Welcome to my digital portfolio!
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">
+                            Hire Me <span>↗</span>
+                        </a>
+
+                        <a href="cv.pdf" class="btn btn-outline" download>
+                            Download CV ↓
+                        </a>
+                    </div>
+
+                    <div class="hero-socials">
+                        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GH</a>
+                        <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+                        <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">IG</a>
+                    </div>
+
+                </div>
+
+                <div class="hero-image-wrapper reveal">
+                    <div class="image-glow"></div>
+
+                    <div class="hero-image">
+                        <img src="images/profile.jpg"
+                             alt="My profile picture"
+                             onerror="this.style.display='none'; this.parentElement.classList.add('image-placeholder');">
+
+                        <span class="placeholder-text">YOUR PHOTO</span>
+                    </div>
+
+                    <div class="floating-card card-top">
+                        <span>✦</span> Creative Thinker
+                    </div>
+
+                    <div class="floating-card card-bottom">
+                        <span class="status-dot"></span>
+                        Building something amazing
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="hero-bottom container">
+                <span>SCROLL TO EXPLORE</span>
+                <span class="scroll-line"></span>
+                <span>01 / 07</span>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="section about-section" id="about">
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <span class="section-label">GET TO KNOW ME</span>
+                    <h2>About <span class="gradient-text">Me</span></h2>
+                    <p>A little introduction about my journey.</p>
+                </div>
+
+                <div class="about-grid">
+
+                    <div class="about-image reveal">
+                        <img src="images/profile.jpg"
+                             alt="Profile portrait"
+                             onerror="this.style.display='none';">
+                        <div class="about-image-decoration"></div>
+                    </div>
+
+                    <div class="about-content reveal">
+
+                        <h3>Passionate about technology and creativity.</h3>
+
+                        <p>
+                            Hello! I'm <strong>Your Name</strong>, an enthusiastic
+                            developer interested in creating beautiful and
+                            meaningful digital experiences.
+                        </p>
+
+                        <p>
+                            I enjoy learning new technologies, solving problems,
+                            developing websites and improving my technical skills.
+                            My goal is to become a skilled Full Stack Developer.
+                        </p>
+
+                        <div class="about-details">
+                            <div>
+                                <span>Name</span>
+                                <strong>Your Name</strong>
+                            </div>
+
+                            <div>
+                                <span>Education</span>
+                                <strong>B.Tech / Your Degree</strong>
+                            </div>
+
+                            <div>
+                                <span>Location</span>
+                                <strong>India</strong>
+                            </div>
+
+                            <div>
+                                <span>Interest</span>
+                                <strong>Web Development</strong>
+                            </div>
+                        </div>
+
+                        <a href="#contact" class="btn btn-primary">
+                            More About Me ↗
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section class="section skills-section" id="skills">
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <span class="section-label">MY EXPERTISE</span>
+                    <h2>Technical <span class="gradient-text">Skills</span></h2>
+                    <p>Technologies and tools I am learning and working with.</p>
+                </div>
+
+                <div class="skills-grid">
+
+                    <div class="skill-card reveal">
+                        <div class="skill-heading"><span>🌐 HTML5</span><span>90%</span></div>
+                        <div class="skill-track"><div class="skill-fill" data-width="90%"></div></div>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <div class="skill-heading"><span>🎨 CSS3</span><span>85%</span></div>
+                        <div class="skill-track"><div class="skill-fill" data-width="85%"></div></div>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <div class="skill-heading"><span>⚡ JavaScript</span><span>75%</span></div>
+                        <div class="skill-track"><div class="skill-fill" data-width="75%"></div></div>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <div class="skill-heading"><span>🐍 Python</span><span>70%</span></div>
+                        <div class="skill-track"><div class="skill-fill" data-width="70%"></div></div>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <div class="skill-heading"><span>☕ Java</span><span>65%</span></div>
+                        <div class="skill-track"><div class="skill-fill" data-width="65%"></div></div>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <div class="skill-heading"><span>⚛ React</span><span>60%</span></div>
+                        <div class="skill-track"><div class="skill-fill" data-width="60%"></div></div>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <div class="skill-heading"><span>🟢 Node.js</span><span>60%</span></div>
+                        <div class="skill-track"><div class="skill-fill" data-width="60%"></div></div>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <div class="skill-heading"><span>🗄 SQL</span><span>75%</span></div>
+                        <div class="skill-track"><div class="skill-fill" data-width="75%"></div></div>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <div class="skill-heading"><span>🔧 Git & GitHub</span><span>80%</span></div>
+                        <div class="skill-track"><div class="skill-fill" data-width="80%"></div></div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section class="section projects-section" id="projects">
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <span class="section-label">MY RECENT WORK</span>
+                    <h2>Featured <span class="gradient-text">Projects</span></h2>
+                    <p>Some projects that demonstrate my development skills.</p>
+                </div>
+
+                <div class="projects-grid">
+
+                    <article class="project-card reveal">
+                        <div class="project-image">
+                            <img src="images/portfolio.jpg" alt="Portfolio website"
+                                 onerror="this.src='https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=700'">
+                            <span class="project-number">01</span>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category">WEB DEVELOPMENT</span>
+                            <h3>Personal Portfolio</h3>
+                            <p>A responsive personal portfolio website showcasing skills, projects and achievements.</p>
+                            <div class="tech-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                            <div class="project-links">
+                                <a href="https://example.com" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+                                <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <div class="project-image">
+                            <img src="images/timer.jpg" alt="Timer application"
+                                 onerror="this.src='https://images.unsplash.com/photo-1501139083538-0139583c060f?w=700'">
+                            <span class="project-number">02</span>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category">JAVASCRIPT APP</span>
+                            <h3>Timer Application</h3>
+                            <p>A functional timer application with start, pause, resume and reset features.</p>
+                            <div class="tech-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                            <div class="project-links">
+                                <a href="https://example.com" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+                                <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <div class="project-image">
+                            <img src="images/weather.jpg" alt="Weather application"
+                                 onerror="this.src='https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?w=700'">
+                            <span class="project-number">03</span>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category">WEB APPLICATION</span>
+                            <h3>Weather Application</h3>
+                            <p>A weather application that displays weather information using a weather API.</p>
+                            <div class="tech-tags"><span>HTML</span><span>CSS</span><span>API</span></div>
+                            <div class="project-links">
+                                <a href="https://example.com" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+                                <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <div class="project-image">
+                            <img src="images/todo.jpg" alt="To-do application"
+                                 onerror="this.src='https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=700'">
+                            <span class="project-number">04</span>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category">PRODUCTIVITY</span>
+                            <h3>To-Do List</h3>
+                            <p>A task management application to add, complete and organize daily tasks.</p>
+                            <div class="tech-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                            <div class="project-links">
+                                <a href="https://example.com" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+                                <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <div class="project-image">
+                            <img src="images/student.jpg" alt="Student management system"
+                                 onerror="this.src='https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=700'">
+                            <span class="project-number">05</span>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category">FULL STACK PROJECT</span>
+                            <h3>Student Management System</h3>
+                            <p>A system to manage student records, academic details and student information.</p>
+                            <div class="tech-tags"><span>HTML</span><span>Java</span><span>SQL</span></div>
+                            <div class="project-links">
+                                <a href="https://example.com" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+                                <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- EDUCATION SECTION -->
+        <section class="section education-section" id="education">
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <span class="section-label">MY QUALIFICATIONS</span>
+                    <h2>My <span class="gradient-text">Education</span></h2>
+                    <p>My academic journey and educational background.</p>
+                </div>
+
+                <div class="timeline">
+
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card">
+                            <span class="timeline-date">2024 – Present</span>
+                            <h3>Bachelor of Technology</h3>
+                            <h4>Your College Name</h4>
+                            <p>Branch: Computer Science and Engineering</p>
+                            <p>Learning programming, software development and computer science fundamentals.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card">
+                            <span class="timeline-date">2022 – 2024</span>
+                            <h3>Intermediate</h3>
+                            <h4>Your College Name</h4>
+                            <p>Stream: MPC</p>
+                            <p>Developed a strong foundation in mathematics and analytical thinking.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card">
+                            <span class="timeline-date">2022</span>
+                            <h3>Secondary School Education</h3>
+                            <h4>Your School Name</h4>
+                            <p>Completed secondary education and developed fundamental academic skills.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CERTIFICATIONS SECTION -->
+        <section class="section certifications-section" id="certifications">
+            <div class="container">
+
+                <div class="
